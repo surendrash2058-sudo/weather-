@@ -1,0 +1,6 @@
+{
+  "appId": "com.surendrash2058.skycast",
+  "appName": "SkyCast Weather",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
