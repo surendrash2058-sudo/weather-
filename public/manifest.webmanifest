@@ -1,0 +1,19 @@
+{
+  "id": "/weather-/",
+  "name": "SkyCast Weather",
+  "short_name": "SkyCast",
+  "description": "Live weather, hourly conditions and a 7-day forecast.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c142b",
+  "theme_color": "#101a35",
+  "icons": [
+    {
+      "src": "./skycast-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
